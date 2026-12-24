@@ -1,0 +1,63 @@
+{
+  "name": "Sarthak Bajaj",
+  "role": "DevOps Engineer at Rabobank",
+  "location": "Utrecht / Amsterdam, Netherlands",
+  "tagline": "I build deployment pipelines, shared components and safe AI-assisted workflows for banking apps.",
+  "links": {"github": "https://github.com/sarthakbajaj3012", "linkedin": "https://www.linkedin.com/in/sarthak-bajaj3012/"},
+  "stats": [
+    {"value": "100+", "label": "teams on the new architecture"},
+    {"value": "~2,000", "label": "pages to migrate"},
+    {"value": "3 days \u2192 minutes", "label": "migration work with an AI agent"},
+    {"value": "2025", "label": "High Potential recognition"}
+  ],
+  "about": [
+    "I'm a DevOps engineer who likes solving problems, and I'm curious about AI and cyber security. At Rabobank I work in a business-banking channel team on deployment pipelines, shared components and frontend standards.",
+    "I did my BSc in Computer Science at Vrije Universiteit Amsterdam (2020-2023). In 2025 I was recognised as a High Potential employee. From 2027 I move into a full-stack engineer role."
+  ],
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "org": "Rabobank",
+      "period": "Sep 2023 - present",
+      "summary": "Business Banking channel team: deployment pipelines, shared components, frontend work and standards compliance. Also worked briefly as a backend engineer.",
+      "points": [
+        "Helped deliver the app's new look-and-feel with a smooth transition for existing users.",
+        "With 2 colleagues, rebuilt the architecture and design of the whole repository for 100+ teams.",
+        "Supported teams migrating about 2,000 pages to the new architecture.",
+        "Enabled AI-assisted migrations and introduced human-in-the-loop review of AI-generated code.",
+        "Built a more reliable app-reports script that replaced a fragile legacy solution and moved legacy script decommissioning forward."
+      ]
+    },
+    {"role": "Teaching Assistant", "org": "Vrije Universiteit Amsterdam", "period": "2023"},
+    {"role": "Full-stack Developer Intern", "org": "Accenture NL", "period": "2022-2023"},
+    {"role": "Software Development Intern", "org": "Nordic Waves Group", "period": "2022"},
+    {"role": "Intern", "org": "Appcino Technologies (Xebia)", "period": "2022"}
+  ],
+  "featured": {
+    "title": "Featured: AI-assisted migration",
+    "items": [
+      {"label": "Problem", "text": "About 2,000 pages across 100+ teams had to move to a new architecture."},
+      {"label": "Approach", "text": "AI agents handle repetitive migration work while humans stay in control."},
+      {"label": "Result", "text": "Work that normally takes 3 days was done in minutes. Teams finished faster than planned."},
+      {"label": "Safeguard", "text": "Every AI-generated PR is checked against fixed guidelines, so speed does not cost quality or safety."}
+    ]
+  },
+  "skills": [
+    {"area": "DevOps", "items": ["Azure DevOps", "CI/CD pipelines"]},
+    {"area": "Frontend", "items": ["Angular", "TypeScript"]},
+    {"area": "Backend", "items": ["Java"]},
+    {"area": "AI", "items": ["AI-assisted migration", "Reviewing AI-generated code"]},
+    {"area": "Security", "items": ["CTFs", "Security research (hobby)"]}
+  ],
+  "projects": [
+    {"name": "Python to C++ compiler", "desc": "A compiler written in C++ that translates Python to C++.", "url": "https://github.com/sarthakbajaj3012/Pythontocpp_compiler"},
+    {"name": "ESP32 plant humidity monitor", "desc": "A soil-humidity sensor on an ESP32 that connects to Home Assistant.", "status": "In progress"}
+  ],
+  "gallery": [],
+  "beyond": [
+    {"title": "Photography", "text": "Nature and cityscapes."},
+    {"title": "Gaming", "text": "RPGs like Horizon, Elden Ring, Black Myth: Wukong and GTA."},
+    {"title": "Badminton", "text": "My go-to way to switch off."},
+    {"title": "Coding challenges and CTFs", "text": "I solve puzzles and follow security news for fun."}
+  ]
+}
