@@ -11,27 +11,31 @@
     {"value": "2025", "label": "High Potential recognition"}
   ],
   "about": [
-    "I'm a DevOps engineer who likes solving problems, and I'm curious about AI and cyber security. At Rabobank I work in a business-banking channel team on deployment pipelines, shared components and frontend standards.",
-    "I did my BSc in Computer Science at Vrije Universiteit Amsterdam (2020-2023). In 2025 I was recognised as a High Potential employee. From 2027 I move into a full-stack engineer role."
+    "I like turning messy, repetitive problems into clean, reliable tooling. I'm happiest when I'm digging into how something really works, whether that's a CI pipeline, a compiler or a CTF challenge.",
+    "I follow cyber security and AI closely, solve coding challenges for fun, and tinker with ESP32 sensors and Home Assistant at home. I also take photos of nature and cities, play RPGs and play badminton. I studied Computer Science at Vrije Universiteit Amsterdam (2020-2023)."
   ],
   "experience": [
     {
       "role": "DevOps Engineer",
       "org": "Rabobank",
       "period": "Sep 2023 - present",
-      "summary": "Business Banking channel team: deployment pipelines, shared components, frontend work and standards compliance. Also worked briefly as a backend engineer.",
+      "summary": "Business Banking channel team: deployment pipelines, shared components, frontend work and standards compliance. Also worked briefly as a backend engineer. Moving into a full-stack engineer role in 2027.",
       "points": [
-        "Helped deliver the app's new look-and-feel with a smooth transition for existing users.",
-        "With 2 colleagues, rebuilt the architecture and design of the whole repository for 100+ teams.",
-        "Supported teams migrating about 2,000 pages to the new architecture.",
-        "Enabled AI-assisted migrations and introduced human-in-the-loop review of AI-generated code.",
-        "Built a more reliable app-reports script that replaced a fragile legacy solution and moved legacy script decommissioning forward."
+        "Helped deliver the app's new look-and-feel, with a smooth transition for existing users.",
+        "Co-designed, with 2 colleagues, the new architecture and design for the whole repository, which will serve 100+ teams.",
+        "Guided teams through migrating about 2,000 pages to the new architecture.",
+        "Enabled AI agent workflows for migrations: work that normally takes 3 days was done in minutes, and teams finished faster than planned.",
+        "Introduced human-in-the-loop review for AI-generated code, with every PR checked against fixed guidelines.",
+        "Built a static route scraper that uses AST analysis of the codebase, replacing a fragile regex-based solution that didn't fit the new architecture. It is more reliable and resilient, and saves time for my team and others.",
+        "Moved the decommissioning of legacy reporting scripts forward, removing boilerplate from the repository.",
+        "Recognised as a High Potential employee in 2025."
       ]
     },
     {"role": "Teaching Assistant", "org": "Vrije Universiteit Amsterdam", "period": "2023"},
     {"role": "Full-stack Developer Intern", "org": "Accenture NL", "period": "2022-2023"},
     {"role": "Software Development Intern", "org": "Nordic Waves Group", "period": "2022"},
-    {"role": "Intern", "org": "Appcino Technologies (Xebia)", "period": "2022"}
+    {"role": "Intern", "org": "Appcino Technologies (Xebia)", "period": "2022"},
+    {"role": "BSc Computer Science", "org": "Vrije Universiteit Amsterdam", "period": "2020-2023"}
   ],
   "featured": {
     "title": "Featured: AI-assisted migration",
