@@ -5,14 +5,14 @@
   "tagline": "Debugging pipelines by day, dodge-rolling through boss fights by night.",
   "links": {"github": "https://github.com/sarthakbajaj3012", "linkedin": "https://www.linkedin.com/in/sarthak-bajaj3012/"},
   "stats": [
-    {"value": "100+", "label": "teams on the new architecture"},
-    {"value": "~2,000", "label": "pages to migrate"},
-    {"value": "3 days \u2192 minutes", "label": "migration work with an AI agent"},
-    {"value": "2025", "label": "High Potential recognition"}
+    {"value": "3+ years", "label": "DevOps and platform engineering at Rabobank"},
+    {"value": "Angular \u00b7 TypeScript", "label": "frontend architecture and shared components"},
+    {"value": "Azure DevOps", "label": "CI/CD pipelines and release automation"},
+    {"value": "AI-assisted", "label": "engineering with human-in-the-loop review"}
   ],
   "about": [
-    "I like turning messy, repetitive problems into clean, reliable tooling. I'm happiest when I'm digging into how something really works, whether that's a CI pipeline, a compiler or a CTF challenge.",
-    "I follow cyber security and AI closely, solve coding challenges for fun, and tinker with ESP32 sensors and Home Assistant at home. I also take photos of nature and cities, play RPGs and play badminton. I studied Computer Science at Vrije Universiteit Amsterdam (2020-2023)."
+    "I am a DevOps engineer at Rabobank with a strong focus on building reliable, maintainable tooling. I enjoy understanding how systems work end to end, and I aim to replace fragile, manual processes with robust, well-tested solutions that teams can depend on.",
+    "Alongside my professional work, I maintain an active interest in cyber security and artificial intelligence, and I build embedded projects with ESP32 and Home Assistant. I hold a BSc in Computer Science from Vrije Universiteit Amsterdam (2020-2023). Outside of technology, I enjoy photography, role-playing games and badminton."
   ],
   "experience": [
     {
@@ -52,7 +52,7 @@
     {"area": "Frontend", "items": ["Angular", "TypeScript"]},
     {"area": "Backend", "items": ["Java"]},
     {"area": "AI", "items": ["AI-assisted migration", "Reviewing AI-generated code"]},
-    {"area": "Security", "items": ["CTFs", "Security research (hobby)"]}
+    {"area": "Security", "items": ["Cyber security"]}
   ],
   "projects": [
     {"name": "Python to C++ compiler", "desc": "A compiler written in C++ that translates Python to C++.", "url": "https://github.com/sarthakbajaj3012/Pythontocpp_compiler"},
@@ -69,6 +69,6 @@
     {"title": "Photography", "text": "Nature and cityscapes."},
     {"title": "Gaming", "text": "RPGs like Horizon, Elden Ring, Black Myth: Wukong and GTA."},
     {"title": "Badminton", "text": "My go-to way to switch off."},
-    {"title": "Coding challenges and CTFs", "text": "I solve puzzles and follow security news for fun."}
+    {"title": "Coding challenges", "text": "I enjoy solving coding puzzles and problems for fun."}
   ]
 }
