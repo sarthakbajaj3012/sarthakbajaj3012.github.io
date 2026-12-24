@@ -25,3 +25,5 @@ Then visit http://localhost:8000.
 ## Deploy
 
 GitHub Pages serves the `main` branch from the repository root. Push to `main` and the site updates.
+
+Last updated: 24 December 2026
