@@ -58,7 +58,13 @@
     {"name": "Python to C++ compiler", "desc": "A compiler written in C++ that translates Python to C++.", "url": "https://github.com/sarthakbajaj3012/Pythontocpp_compiler"},
     {"name": "ESP32 plant humidity monitor", "desc": "A soil-humidity sensor on an ESP32 that connects to Home Assistant.", "status": "In progress"}
   ],
-  "gallery": [],
+  "gallery": [
+    {"src": "images/IMG_8979.jpg", "alt": "Fallow deer resting among trees in a forest"},
+    {"src": "images/IMG_6741.jpg", "alt": "Castle above a river on a misty autumn morning"},
+    {"src": "images/IMG_2940.jpg", "alt": "Heather and a small lake in the dunes"},
+    {"src": "images/IMG_1622.jpg", "alt": "Cyclist passing The Movies cinema in Amsterdam"},
+    {"src": "images/IMG_8419.jpg", "alt": "Autumn street lined with red-leafed trees"}
+  ],
   "beyond": [
     {"title": "Photography", "text": "Nature and cityscapes."},
     {"title": "Gaming", "text": "RPGs like Horizon, Elden Ring, Black Myth: Wukong and GTA."},

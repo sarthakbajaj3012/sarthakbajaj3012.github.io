@@ -4,6 +4,7 @@ const sec=(id,title,...k)=>{const s=document.getElementById(id);s.className='sec
 
 (async()=>{
   const d=await(await fetch('src/data/portfolio.json')).json();
+  document.body.prepend(h('div','progress'));
   document.getElementById('hero').append(
     h('p','eyebrow',d.location),h('h1','',d.name),h('h2','role',d.role),h('p','lead',d.tagline),
     h('div','cta',link(d.links.linkedin,'LinkedIn','btn'),link(d.links.github,'GitHub','btn ghost')),
@@ -14,11 +15,17 @@ const sec=(id,title,...k)=>{const s=document.getElementById(id);s.className='sec
   sec('featured',d.featured.title,h('div','grid',d.featured.items.map(i=>h('div','card',h('h4','',i.label),h('p','',i.text)))));
   sec('skills','Skills',h('div','grid',d.skills.map(s=>h('div','card',h('h4','',s.area),h('div','chips',s.items.map(i=>h('span','chip',i)))))));
   sec('projects','Projects',h('div','grid',d.projects.map(p=>h('div','card',h('h4','',p.name),h('p','',p.desc),p.url?link(p.url,'View on GitHub \u2192','more'):h('small','',p.status||'')))));
-  if(d.gallery.length){sec('gallery','Photography',h('div','gallery',d.gallery.map(g=>{const i=h('img');i.src=g.src;i.alt=g.alt;i.loading='lazy';return i})))}else{document.getElementById('gallery').remove()}
+  if(d.gallery.length){
+    sec('gallery','Photography',h('div','gallery',d.gallery.map(g=>{
+      const i=h('img');i.src=g.src;i.alt=g.alt;i.loading='lazy';
+      i.onerror=()=>{i.remove();if(!document.querySelector('.gallery img'))document.getElementById('gallery')?.remove()};
+      return i;
+    })));
+  }else{document.getElementById('gallery').remove()}
   sec('beyond','Beyond work',h('div','grid',d.beyond.map(b=>h('div','card',h('h4','',b.title),h('p','',b.text)))));
   document.getElementById('contact').append(h('span','',`\u00a9 ${new Date().getFullYear()} ${d.name}`),link(d.links.linkedin,'LinkedIn'),link(d.links.github,'GitHub'));
   const nav=document.getElementById('nav');
-  [['about','About'],['experience','Experience'],['projects','Projects'],['beyond','Beyond']].forEach(([i,t])=>{const a=h('a','',t);a.href='#'+i;nav.append(a)});
+  [['about','About'],['experience','Experience'],['projects','Projects'],['gallery','Photos'],['beyond','Beyond']].forEach(([i,t])=>{if(!document.getElementById(i))return;const a=h('a','',t);a.href='#'+i;nav.append(a)});
   const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
   document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
 })();
