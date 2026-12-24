@@ -20,17 +20,17 @@
       "role": "DevOps Engineer",
       "org": "Rabobank",
       "period": "Sep 2023 - present",
-      "summary": "Part of the platform team that manages the new app architecture. Also work in the Business Banking channel team on deployment pipelines, shared components, frontend work and standards compliance, and worked briefly as a backend engineer. Moving into a full-stack engineer role in 2027.",
+      "summary": "Platform team and Business Banking channel team. Responsible for the new application architecture, deployment pipelines, shared components and standards compliance. Transitioning to a full-stack engineer role in 2027.",
       "points": [
-        "Part of the platform team that manages the new architecture and supports the 100+ teams building on it.",
-        "Helped deliver the app's new look-and-feel, with a smooth transition for existing users.",
-        "Co-designed, with 2 colleagues, the new architecture and design for the whole repository, which will serve 100+ teams.",
-        "Guided teams through migrating about 2,000 pages to the new architecture.",
-        "Enabled AI agent workflows for migrations: work that normally takes 3 days was done in minutes, and teams finished faster than planned.",
-        "Introduced human-in-the-loop review for AI-generated code, with every PR checked against fixed guidelines.",
-        "Built a static route scraper that uses AST analysis of the codebase, replacing a fragile regex-based solution that didn't fit the new architecture. It is more reliable and resilient, and saves time for my team and others.",
-        "Moved the decommissioning of legacy reporting scripts forward, removing boilerplate from the repository.",
-        "Recognised as a High Potential employee in 2025."
+        "Maintain the new application architecture as part of the platform team, supporting 100+ development teams.",
+        "Co-designed the architecture and design of the shared repository.",
+        "Contributed to the new look-and-feel, ensuring a seamless transition for existing users.",
+        "Supported teams in migrating approximately 2,000 pages to the new architecture.",
+        "Introduced AI agent workflows for migrations, reducing a three-day task to minutes.",
+        "Established human-in-the-loop review: every AI-generated pull request is checked against defined guidelines.",
+        "Developed a static route scraper based on AST analysis, replacing a fragile regex-based solution with a more reliable one.",
+        "Advanced the decommissioning of legacy reporting scripts, removing boilerplate from the repository.",
+        "Recognised as a High Potential employee (2025)."
       ]
     },
     {"role": "Teaching Assistant", "org": "Vrije Universiteit Amsterdam", "period": "2023"},
