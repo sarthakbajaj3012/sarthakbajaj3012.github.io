@@ -2,7 +2,7 @@
   "name": "Sarthak Bajaj",
   "role": "DevOps Engineer at Rabobank",
   "location": "Utrecht / Amsterdam, Netherlands",
-  "tagline": "I build deployment pipelines, shared components and safe AI-assisted workflows for banking apps.",
+  "tagline": "Debugging pipelines by day, dodge-rolling through boss fights by night.",
   "links": {"github": "https://github.com/sarthakbajaj3012", "linkedin": "https://www.linkedin.com/in/sarthak-bajaj3012/"},
   "stats": [
     {"value": "100+", "label": "teams on the new architecture"},
@@ -19,8 +19,9 @@
       "role": "DevOps Engineer",
       "org": "Rabobank",
       "period": "Sep 2023 - present",
-      "summary": "Business Banking channel team: deployment pipelines, shared components, frontend work and standards compliance. Also worked briefly as a backend engineer. Moving into a full-stack engineer role in 2027.",
+      "summary": "Part of the platform team that manages the new app architecture. Also work in the Business Banking channel team on deployment pipelines, shared components, frontend work and standards compliance, and worked briefly as a backend engineer. Moving into a full-stack engineer role in 2027.",
       "points": [
+        "Part of the platform team that manages the new architecture and supports the 100+ teams building on it.",
         "Helped deliver the app's new look-and-feel, with a smooth transition for existing users.",
         "Co-designed, with 2 colleagues, the new architecture and design for the whole repository, which will serve 100+ teams.",
         "Guided teams through migrating about 2,000 pages to the new architecture.",
